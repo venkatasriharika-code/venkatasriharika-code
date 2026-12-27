@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner-typing-v3.svg" width="100%" alt="Illustrated Harika in black typing on her laptop" />
+  <img src="./banner-portrait-v4.svg" width="100%" alt="Portrait illustration of Harika wearing glasses and a black outfit at her laptop" />
 </p>
 
 <p align="center">
