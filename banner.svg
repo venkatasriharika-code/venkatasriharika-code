@@ -1,18 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Venkata Sriharika Prathipati, computer science and AI developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-label="Illustration of Harika wearing glasses, waving beside a laptop">
 <defs>
-<linearGradient id="background" x2="1" y2="1"><stop stop-color="#10172a"/><stop offset="1" stop-color="#211335"/></linearGradient>
-<linearGradient id="spectrum"><stop stop-color="#3fe0d0"/><stop offset=".55" stop-color="#8c9bff"/><stop offset="1" stop-color="#f6a6db"/></linearGradient>
-<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#fff" stroke-opacity=".065" fill="none"/></pattern>
-<linearGradient id="fade"><stop stop-color="#10172a"/><stop offset="1" stop-color="#10172a" stop-opacity="0"/></linearGradient>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111a32"/><stop offset="1" stop-color="#32204d"/></linearGradient>
+ <linearGradient id="glow" x2="1" y2="1"><stop stop-color="#59e1ce"/><stop offset=".55" stop-color="#9c9fff"/><stop offset="1" stop-color="#eea7dc"/></linearGradient>
+ <linearGradient id="shirt" x2="1" y2="1"><stop stop-color="#928af6"/><stop offset="1" stop-color="#51469c"/></linearGradient>
+ <linearGradient id="laptop" x2="1" y2="1"><stop stop-color="#424d71"/><stop offset="1" stop-color="#222b48"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#7973d9" stop-opacity=".45"/><stop offset="1" stop-color="#7973d9" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#d0dcff" stroke-opacity=".065"/></pattern>
+ <clipPath id="edge"><rect width="900" height="340" rx="18"/></clipPath>
 </defs>
-<rect width="900" height="260" rx="16" fill="url(#background)"/>
-<rect width="900" height="260" rx="16" fill="url(#grid)"/>
-<path d="M590 95 C650 25 695 235 755 115 S850 20 950 80" stroke="url(#spectrum)" stroke-width="1.7" opacity="0.28" fill="none" stroke-dasharray="360 12"><animate attributeName="stroke-dashoffset" from="0" to="-372" dur="7s" repeatCount="indefinite"/></path><path d="M590 106 C650 38 695 230 755 122 S850 36 950 91" stroke="url(#spectrum)" stroke-width="1.7" opacity="0.35" fill="none" stroke-dasharray="360 12"><animate attributeName="stroke-dashoffset" from="0" to="-372" dur="7.5s" repeatCount="indefinite"/></path><path d="M590 117 C650 51 695 225 755 129 S850 52 950 102" stroke="url(#spectrum)" stroke-width="1.7" opacity="0.41" fill="none" stroke-dasharray="360 12"><animate attributeName="stroke-dashoffset" from="0" to="-372" dur="8s" repeatCount="indefinite"/></path><path d="M590 128 C650 64 695 220 755 136 S850 68 950 113" stroke="url(#spectrum)" stroke-width="1.7" opacity="0.48" fill="none" stroke-dasharray="360 12"><animate attributeName="stroke-dashoffset" from="0" to="-372" dur="8.5s" repeatCount="indefinite"/></path><path d="M590 139 C650 77 695 215 755 143 S850 84 950 124" stroke="url(#spectrum)" stroke-width="1.7" opacity="0.54" fill="none" stroke-dasharray="360 12"><animate attributeName="stroke-dashoffset" from="0" to="-372" dur="9s" repeatCount="indefinite"/></path><path d="M590 150 C650 90 695 210 755 150 S850 100 950 135" stroke="url(#spectrum)" stroke-width="1.7" opacity="0.60" fill="none" stroke-dasharray="360 12"><animate attributeName="stroke-dashoffset" from="0" to="-372" dur="9.5s" repeatCount="indefinite"/></path><path d="M590 161 C650 103 695 205 755 157 S850 116 950 146" stroke="url(#spectrum)" stroke-width="1.7" opacity="0.67" fill="none" stroke-dasharray="360 12"><animate attributeName="stroke-dashoffset" from="0" to="-372" dur="10s" repeatCount="indefinite"/></path><path d="M590 172 C650 116 695 200 755 164 S850 132 950 157" stroke="url(#spectrum)" stroke-width="1.7" opacity="0.74" fill="none" stroke-dasharray="360 12"><animate attributeName="stroke-dashoffset" from="0" to="-372" dur="10.5s" repeatCount="indefinite"/></path><path d="M590 183 C650 129 695 195 755 171 S850 148 950 168" stroke="url(#spectrum)" stroke-width="1.7" opacity="0.80" fill="none" stroke-dasharray="360 12"><animate attributeName="stroke-dashoffset" from="0" to="-372" dur="11s" repeatCount="indefinite"/></path>
-<circle cx="787" cy="130" r="70" fill="none" stroke="#8c9bff" stroke-opacity=".25" stroke-dasharray="3 7"><animateTransform attributeName="transform" type="rotate" from="0 787 130" to="360 787 130" dur="35s" repeatCount="indefinite"/></circle>
-<rect x="0" y="0" width="620" height="260" rx="16" fill="url(#fade)"/>
-<rect x="38" y="34" width="32" height="3" rx="1.5" fill="#3fe0d0"/>
-<text x="38" y="69" font-family="Arial,sans-serif" font-size="14" letter-spacing="2.5" fill="#83e9df">COMPUTER SCIENCE  /  AI</text>
-<text x="36" y="127" font-family="Arial,sans-serif" font-size="48" font-weight="700" fill="#f5f4ff">Hi, I’m Harika</text>
-<text x="39" y="165" font-family="Arial,sans-serif" font-size="21" fill="#c7c4e5">Venkata Sriharika Prathipati</text>
-<text x="39" y="221" font-family="monospace" font-size="14" fill="#a8abc9">RESEARCH  ·  BUILD  ·  SHARE</text>
+<g clip-path="url(#edge)">
+ <rect width="900" height="340" fill="url(#bg)"/>
+ <rect width="900" height="340" fill="url(#grid)"/>
+ <circle cx="701" cy="160" r="185" fill="url(#halo)"/>
+ <g fill="none" stroke="url(#glow)" opacity=".28">
+  <circle cx="710" cy="160" r="140" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0 710 160" to="360 710 160" dur="55s" repeatCount="indefinite"/></circle>
+  <circle cx="710" cy="160" r="125"/>
+ </g>
+ <g fill="#7ee5d9">
+  <circle cx="560" cy="55" r="3"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="853" cy="65" r="2.5"><animate attributeName="opacity" values="1;.3;1" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="535" cy="245" r="2"/>
+ </g>
+ <path d="M0 300 Q250 280 480 310 T930 300 V350 H0Z" fill="#0d162c" opacity=".55"/>
+ <rect x="42" y="44" width="34" height="4" rx="2" fill="url(#glow)"/>
+ <text x="42" y="82" fill="#83e9dc" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">HELLO, WORLD</text>
+ <text x="39" y="147" fill="#f8f5ff" font-family="Arial,sans-serif" font-size="55" font-weight="700">Hi, I’m Harika!</text>
+ <text x="43" y="184" fill="#d9d6ef" font-family="Arial,sans-serif" font-size="21">Venkata Sriharika Prathipati</text>
+ <text x="43" y="221" fill="#b9b9d5" font-family="Arial,sans-serif" font-size="17">Computer Science · AI &amp; ML</text>
+ <rect x="42" y="252" width="250" height="33" rx="16.5" fill="#ffffff" fill-opacity=".07" stroke="#a6a5e9" stroke-opacity=".35"/>
+ <text x="57" y="274" fill="#c9c7ec" font-family="monospace" font-size="13">research · build · share</text>
+ <!-- Hair behind shoulders -->
+ <path d="M622 131 Q610 73 650 57 Q678 43 704 60 Q735 76 727 133 Q725 158 741 185 Q718 204 677 191 Q633 209 608 184 Q624 159 622 131Z" fill="#302238" stroke="#17182d" stroke-width="3"/>
+ <path d="M626 133 Q621 165 617 180 M719 139 Q719 162 732 180" fill="none" stroke="#604058" stroke-width="3" stroke-linecap="round"/>
+ <!-- Waving arm and hand -->
+ <g transform="translate(720 199)">
+  <g>
+   <animateTransform attributeName="transform" type="rotate" values="-5;4;-12;5;-11;3;-5;-5" keyTimes="0;.12;.24;.36;.48;.60;.72;1" dur="4.8s" repeatCount="indefinite"/>
+   <path d="M-4 -12 Q13 -22 26 -39 L40 -67 L56 -58 Q48 -27 22 2 Q9 15 -6 8Z" fill="url(#shirt)" stroke="#403678" stroke-width="2.5"/>
+   <path d="M39 -67 L55 -60 L58 -69 Q61 -74 67 -81 L72 -91 Q73 -96 70 -97 Q67 -98 64 -93 L60 -87 L62 -106 Q62 -111 58 -111 Q55 -111 54 -106 L52 -95 L52 -115 Q52 -120 48 -120 Q44 -120 44 -115 L43 -96 L39 -110 Q38 -115 34 -113 Q31 -112 32 -107 L35 -88 L30 -94 Q27 -97 24 -94 Q22 -92 25 -87 L34 -73Z" fill="#d99570" stroke="#a85f50" stroke-width="2" stroke-linejoin="round"/>
+   <path d="M40 -83 Q47 -89 55 -82" fill="none" stroke="#b96e59" stroke-width="1.8" stroke-linecap="round"/>
+   <path d="M39 -67 L56 -60 L59 -67 L42 -74Z" fill="#b2a8ff"/>
+  </g>
+ </g>
+ <!-- Shirt and neck -->
+ <path d="M617 205 Q628 179 653 175 L698 175 Q721 182 732 203 L748 264 L602 264Z" fill="url(#shirt)" stroke="#44397f" stroke-width="2.5"/>
+ <path d="M659 156 L658 179 Q676 196 694 179 L693 155Z" fill="#cf8868" stroke="#aa6555" stroke-width="2"/>
+ <path d="M650 177 Q674 207 701 177" fill="none" stroke="#c2b8ff" stroke-width="3"/>
+ <!-- Face -->
+ <ellipse cx="632" cy="121" rx="8" ry="12" fill="#d99570"/>
+ <ellipse cx="715" cy="121" rx="8" ry="12" fill="#d99570"/>
+ <path d="M634 98 Q638 72 675 71 Q709 75 715 103 L712 133 Q706 159 676 170 Q650 165 638 143Z" fill="#e3a17c" stroke="#ad6958" stroke-width="2"/>
+ <path d="M630 111 Q622 70 657 60 Q684 51 708 72 Q724 87 719 109 Q702 103 687 82 Q673 103 636 107Z" fill="#392638"/>
+ <path d="M637 93 Q662 87 676 70 M689 70 Q701 85 710 91" fill="none" stroke="#694357" stroke-width="3" stroke-linecap="round"/>
+ <path d="M643 110 Q652 106 662 110 M687 110 Q698 106 706 111" fill="none" stroke="#573847" stroke-width="2.5" stroke-linecap="round"/>
+ <g fill="#35283a">
+  <ellipse cx="654" cy="120" rx="3" ry="4.5"><animate attributeName="ry" values="4.5;4.5;.7;4.5;4.5" keyTimes="0;.43;.45;.47;1" dur="5s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="696" cy="120" rx="3" ry="4.5"><animate attributeName="ry" values="4.5;4.5;.7;4.5;4.5" keyTimes="0;.43;.45;.47;1" dur="5s" repeatCount="indefinite"/></ellipse>
+ </g>
+ <g fill="#bfe4ff" fill-opacity=".12" stroke="#292943" stroke-width="3">
+  <rect x="637" y="111" width="32" height="22" rx="8"/>
+  <rect x="680" y="111" width="32" height="22" rx="8"/>
+  <path d="M669 118 Q675 114 680 118 M632 115 L637 117 M712 117 L717 114" fill="none"/>
+ </g>
+ <path d="M674 123 L671 136 L677 137" fill="none" stroke="#b96d59" stroke-width="2" stroke-linecap="round"/>
+ <path d="M661 144 Q675 155 690 143 Q675 164 661 144Z" fill="#8d4850"/>
+ <path d="M665 145 Q675 150 686 145" fill="none" stroke="#fff0df" stroke-width="2.5" stroke-linecap="round"/>
+ <circle cx="632" cy="137" r="3.5" fill="#f2cf86"/>
+ <circle cx="716" cy="137" r="3.5" fill="#f2cf86"/>
+ <!-- Desk and computer -->
+ <path d="M523 279 H900 V298 H523Z" fill="#5f5276"/>
+ <path d="M523 279 H900" stroke="#a79bc3" stroke-width="3"/>
+ <path d="M620 212 Q610 224 623 241 L655 260 L667 247 L642 223" fill="url(#shirt)" stroke="#483b83" stroke-width="2"/>
+ <g>
+  <animateTransform attributeName="transform" type="translate" values="0 0;2 -3;0 0;-2 -2;0 0" dur=".85s" repeatCount="indefinite"/>
+  <path d="M655 247 Q664 243 674 248 L686 256 Q689 260 684 262 L661 259 L652 256Z" fill="#e3a17c" stroke="#ad6958" stroke-width="1.5"/>
+ </g>
+ <path d="M544 198 Q542 194 548 193 L628 193 Q633 193 634 199 L649 261 H560Z" fill="url(#laptop)" stroke="#8190b4" stroke-width="2.5"/>
+ <path d="M552 201 H626 L639 252 H564Z" fill="#303b5b"/>
+ <path d="M587 222 L581 228 L590 234 M599 220 L595 236 M605 222 L613 228 L606 234" fill="none" stroke="#75e4d6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M559 261 H697 L685 269 H567Z" fill="#677493" stroke="#8391ad" stroke-width="1.5"/>
+ <path d="M561 270 H685" stroke="#202a46" stroke-width="3" stroke-linecap="round"/>
+</g>
 </svg>
