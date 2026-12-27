@@ -1,10 +1,16 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Animated banner introducing Venkata Sriharika Prathipati" />
+  <img src="./banner.svg" width="100%" alt="Illustrated Harika waving beside her laptop" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/venkata-sriharika-prathipati-b9491b300"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:sriharikaprathipati@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-493F78?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Harika" /></a>
+  <a href="https://www.linkedin.com/in/venkata-sriharika-prathipati-b9491b300">
+    <img src="./linkedin.svg" width="360" alt="Connect on LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/venkata-sriharika-prathipati-b9491b300"><b>Venkata Sriharika Prathipati on LinkedIn</b></a>
+  · <a href="mailto:sriharikaprathipati@gmail.com">Email me</a>
 </p>
 
 ## About me
