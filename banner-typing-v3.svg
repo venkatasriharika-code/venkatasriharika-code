@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-label="Illustrated Harika in a black outfit typing on a laptop">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11182b"/><stop offset=".55" stop-color="#202340"/><stop offset="1" stop-color="#302346"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#67e5d2"/><stop offset=".55" stop-color="#a5a2ff"/><stop offset="1" stop-color="#e1a4da"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#a6a0ff" stop-opacity=".35"/><stop offset="1" stop-color="#8177d3" stop-opacity="0"/></radialGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#f6cfb6"/><stop offset=".46" stop-color="#edbfa4"/><stop offset=".8" stop-color="#d99b84"/><stop offset="1" stop-color="#ba776b"/></linearGradient>
+ <linearGradient id="neck" x2="1" y2="1"><stop stop-color="#b97d6b"/><stop offset=".55" stop-color="#e6af94"/><stop offset="1" stop-color="#f0c2a8"/></linearGradient>
+ <radialGradient id="cheek"><stop stop-color="#d67e79" stop-opacity=".48"/><stop offset="1" stop-color="#d67e79" stop-opacity="0"/></radialGradient>
+ <linearGradient id="hair" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#191724"/><stop offset=".32" stop-color="#322735"/><stop offset=".55" stop-color="#493548"/><stop offset=".77" stop-color="#272132"/><stop offset="1" stop-color="#171624"/></linearGradient>
+ <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30313c"/><stop offset=".35" stop-color="#171820"/><stop offset=".72" stop-color="#101116"/><stop offset="1" stop-color="#292b35"/></linearGradient>
+ <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#56617c"/><stop offset=".5" stop-color="#303a54"/><stop offset="1" stop-color="#20283e"/></linearGradient>
+ <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#e5e2ff" stroke-opacity=".055"/></pattern>
+ <linearGradient id="fade"><stop stop-color="#151b30"/><stop offset="1" stop-color="#151b30" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="960" height="340" rx="18" fill="url(#bg)"/>
+<rect width="960" height="340" rx="18" fill="url(#grid)"/>
+<circle cx="752" cy="155" r="208" fill="url(#light)"/>
+<g fill="none" stroke="#aaa1f1" stroke-opacity=".25">
+ <circle cx="750" cy="154" r="139" stroke-dasharray="2 7"><animateTransform attributeName="transform" type="rotate" from="0 750 154" to="360 750 154" dur="65s" repeatCount="indefinite"/></circle>
+ <circle cx="750" cy="154" r="124"/>
+</g>
+<g fill="#77e1d2">
+ <circle cx="565" cy="62" r="3"><animate attributeName="opacity" values=".4;1;.4" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="891" cy="78" r="2.5"><animate attributeName="opacity" values="1;.3;1" dur="4s" repeatCount="indefinite"/></circle>
+ <circle cx="539" cy="234" r="2"/>
+</g>
+<g font-family="Arial,sans-serif">
+ <rect x="42" y="42" width="36" height="4" rx="2" fill="url(#accent)"/>
+ <text x="43" y="78" font-size="14" letter-spacing="2.4" font-weight="700" fill="#83e9dc">HELLO, WORLD</text>
+ <text x="39" y="143" font-size="56" font-weight="700" fill="#faf7ff">Hi, I’m Harika!</text>
+ <text x="43" y="180" font-size="21" fill="#ded9f2">Venkata Sriharika Prathipati</text>
+ <text x="43" y="216" font-size="17" fill="#bbb9d5">Computer Science · AI &amp; ML</text>
+ <rect x="42" y="250" width="247" height="33" rx="16" fill="#ffffff" fill-opacity=".06" stroke="#a6a5e9" stroke-opacity=".35"/>
+ <text x="57" y="272" font-family="monospace" font-size="13" fill="#cecaef">research · build · share</text>
+</g>
+<!-- Hair silhouette -->
+<path d="M672 101 Q661 66 686 48 Q712 29 750 43 Q784 52 792 87 Q800 117 790 155 Q786 183 803 209 Q787 228 748 217 Q705 232 669 208 Q680 187 675 164Z" fill="url(#hair)" stroke="#171520" stroke-width="2"/>
+<g fill="none" stroke-linecap="round">
+ <path d="M759 63 Q786 84 779 137 Q773 175 793 203 M771 72 Q797 105 785 156 Q783 180 799 202 M749 57 Q774 82 765 131 Q759 177 780 207 M687 150 Q695 181 679 204" stroke="#705365" stroke-width="2" opacity=".65"/>
+ <path d="M782 100 Q787 127 779 154 M771 163 Q770 188 783 200 M684 164 Q687 185 676 199" stroke="#9b7083" stroke-width="1" opacity=".55"/>
+</g>
+<!-- Black top -->
+<path d="M679 230 Q687 201 716 190 L737 183 L763 181 Q801 189 823 212 Q840 233 857 282 L869 306 H659Z" fill="url(#cloth)" stroke="#11121b" stroke-width="2"/>
+<path d="M715 165 L717 192 Q728 210 746 210 Q759 205 769 191 L754 159Z" fill="url(#neck)"/>
+<path d="M714 189 Q735 224 767 190" fill="none" stroke="#484751" stroke-width="3"/>
+<path d="M799 205 Q824 219 836 253 M782 216 Q800 229 805 248 M818 270 Q832 285 840 300" fill="none" stroke="#45454f" stroke-width="2" opacity=".65"/>
+<!-- Face, three-quarter view -->
+<path d="M681 89 Q686 64 717 58 Q747 56 764 77 Q778 96 768 122 L760 143 Q754 161 735 172 Q724 178 713 171 Q699 164 694 151 L689 143 Q681 142 678 138 Q677 136 681 132 L687 123 Q679 111 681 89Z" fill="url(#skin)" stroke="#b57d6d" stroke-width="1.4"/>
+<ellipse cx="723" cy="139" rx="24" ry="16" fill="url(#cheek)"/>
+<path d="M753 119 Q763 109 770 116 Q776 124 767 135 Q762 141 755 138Z" fill="url(#skin)" stroke="#b57d6d" stroke-width="1.5"/>
+<path d="M761 127 Q766 118 769 122 M761 130 Q765 132 765 126" fill="none" stroke="#b57c6c" stroke-width="1.4" stroke-linecap="round"/>
+<!-- Hairline and locks -->
+<path d="M677 106 Q666 89 678 66 Q690 41 721 42 Q754 37 773 60 Q790 76 781 108 L766 123 L760 118 Q758 95 746 81 Q729 72 722 58 Q712 77 682 92Z" fill="url(#hair)"/>
+<path d="M722 55 Q722 77 746 91 Q758 101 757 119 Q753 137 761 154 Q752 148 749 132 Q745 111 735 96 Q720 81 718 65Z" fill="url(#hair)"/>
+<g fill="none" stroke-linecap="round">
+ <path d="M680 83 Q694 53 716 49 M684 88 Q709 68 719 50 M728 49 Q751 54 764 78 Q774 96 769 111 M733 52 Q753 65 760 86 M724 62 Q728 79 747 96" stroke="#745469" stroke-width="2" opacity=".75"/>
+ <path d="M687 77 Q698 57 714 52 M739 52 Q759 62 766 86 M747 88 Q757 102 757 111" stroke="#ad8193" stroke-width="1" opacity=".58"/>
+</g>
+<!-- Brow, eye, glasses -->
+<path d="M687 102 Q696 97 707 101" fill="none" stroke="#513541" stroke-width="3" stroke-linecap="round"/>
+<path d="M688 112 Q697 106 705 111 Q698 116 689 114Z" fill="#f5dfd1"/>
+<ellipse cx="694" cy="111.5" rx="2.8" ry="3.5" fill="#3d303b"/>
+<circle cx="693" cy="110" r=".9" fill="#fff"/>
+<path d="M687 111 Q696 106 705 111" fill="none" stroke="#573b40" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M686 120 Q686 128 681 134 Q680 138 687 139" fill="none" stroke="#bd8575" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M690 148 Q696 146 700 148 Q695 152 690 150Z" fill="#a65d60"/>
+<path d="M691 148 Q697 149 700 148" fill="none" stroke="#79494b" stroke-width="1"/>
+<path d="M717 101 Q725 97 733 101" fill="none" stroke="#513541" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M718 111 Q726 106 734 111 Q727 115 719 113Z" fill="#f5dfd1"/>
+<ellipse cx="724" cy="111" rx="2.7" ry="3.3" fill="#3d303b"/>
+<circle cx="723" cy="110" r=".8" fill="white"/>
+<path d="M718 111 Q726 106 734 111" fill="none" stroke="#573b40" stroke-width="1.5"/>
+<g fill="#b9e4ff" fill-opacity=".10" stroke="#292630" stroke-width="2.6">
+ <path d="M680 106 Q690 102 704 104 Q709 105 708 111 L706 119 Q703 124 693 124 Q686 124 683 119Z"/>
+ <path d="M709 109 Q713 106 716 108" fill="none"/>
+ <path d="M716 106 Q724 103 734 105 L739 108 L737 117 Q733 122 724 122 Q718 122 716 117Z"/>
+ <path d="M738 108 L761 116" fill="none"/>
+</g>
+<path d="M686 108 L696 105 M720 108 L728 106" stroke="#e6f2ff" stroke-width="1.3" opacity=".6"/>
+<circle cx="762" cy="138" r="3" fill="#e5bd78"/>
+<!-- Desk -->
+<path d="M512 279 H960 V300 H512Z" fill="#49435d"/>
+<path d="M512 279 H960" stroke="#89819e" stroke-width="2.5"/>
+<!-- Far sleeve, arm and hand -->
+<path d="M771 211 Q784 216 789 236 L798 251 Q789 260 773 264 L737 266 L732 252 L766 245 L755 224Z" fill="url(#cloth)" stroke="#11121a" stroke-width="2"/>
+<g>
+ <animateTransform attributeName="transform" type="translate" values="0 0;1 -2;0 0;-1 -1;0 0" dur=".72s" repeatCount="indefinite"/>
+ <path d="M738 251 Q729 248 723 252 L711 258 Q705 260 701 261 Q699 264 704 265 L719 263 L710 267 Q709 270 713 270 L730 266 Q737 265 742 262Z" fill="url(#skin)" stroke="#b78070" stroke-width="1.3"/>
+ <path d="M720 257 L730 254 M718 262 L731 258" fill="none" stroke="#bf8979" stroke-width="1"/>
+</g>
+<!-- Laptop screen and keyboard -->
+<path d="M526 172 Q524 168 530 168 H625 Q629 168 631 174 L650 258 H545Z" fill="url(#metal)" stroke="#8591b0" stroke-width="2"/>
+<path d="M534 176 H624 L640 250 H550Z" fill="#303953"/>
+<path d="M565 202 L557 210 L570 219 M581 199 L574 223 M588 202 L600 211 L591 220" fill="none" stroke="#78ddce" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M546 258 H745 L728 275 H555Z" fill="#65718a" stroke="#8692aa" stroke-width="1.6"/>
+<path d="M650 260 H732 L722 268 H651Z" fill="#424b63"/>
+<g stroke="#929bb2" stroke-width="1" opacity=".85">
+ <path d="M653 263 H728 M653 266 H724 M660 260 L658 268 M669 260 L666 268 M679 260 L675 268 M690 260 L684 268 M701 260 L694 268 M711 260 L705 268 M721 260 L716 268"/>
+</g>
+<path d="M555 275 H727" stroke="#232c42" stroke-width="3" stroke-linecap="round"/>
+<!-- Near sleeve and typing hand -->
+<path d="M808 213 Q828 224 831 245 Q832 258 817 269 Q800 278 776 274 L750 268 L754 251 L787 253 Q791 249 789 241 L785 229" fill="url(#cloth)" stroke="#11121a" stroke-width="2"/>
+<path d="M805 224 Q821 237 817 251 Q812 261 798 263 M762 253 L757 268" fill="none" stroke="#44454f" stroke-width="2" opacity=".8"/>
+<g>
+ <animateTransform attributeName="transform" type="translate" values="0 0;-2 -2;0 0;2 -3;0 0" dur=".9s" repeatCount="indefinite"/>
+ <path d="M755 251 Q746 247 737 250 L724 255 L711 259 Q708 261 711 263 Q713 265 718 264 L731 261 L719 266 Q717 268 720 270 Q722 271 727 269 L738 265 L729 270 Q727 273 732 274 Q736 274 741 270 L750 266 L757 266Z" fill="url(#skin)" stroke="#b78070" stroke-width="1.4" stroke-linejoin="round"/>
+ <path d="M732 261 L740 256 M738 265 L745 260 M742 269 L749 263" fill="none" stroke="#bd8575" stroke-width="1.1" stroke-linecap="round"/>
+</g>
+</svg>
